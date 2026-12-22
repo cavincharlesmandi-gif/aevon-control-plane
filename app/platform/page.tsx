@@ -1,0 +1,6 @@
+import { BarChart3, BrainCircuit, ShieldCheck, Workflow } from "lucide-react"
+import { AppPageShell } from "@/components/app-page-shell"
+
+export default function PlatformPage() {
+  return <AppPageShell eyebrow="The platform" title="Intelligence that moves at machine speed." description="Aevon gives teams a governed control plane for autonomous decision-making. Connect your systems, define the boundaries, and let intelligent agents act with confidence." cta="Explore the control plane" stats={[{ label: "Connected systems", value: "42", detail: "+8 this month" }, { label: "Decisions automated", value: "1.8M", detail: "99.98% policy compliant" }, { label: "Median response", value: "180ms", detail: "Across active agents" }]} items={[{ icon: BrainCircuit, title: "Agentic reasoning", description: "Plan, execute, and reflect across complex workflows without losing the thread." }, { icon: ShieldCheck, title: "Governed autonomy", description: "Apply approval gates, role-aware policies, and full audit trails to every action.", status: "Protected" }, { icon: Workflow, title: "Composable orchestration", description: "Connect APIs, data, and tools into reusable skills for every team." }, { icon: BarChart3, title: "Outcome telemetry", description: "Understand what your agents decided and how those decisions perform." }]} />
+}
